@@ -34,7 +34,7 @@
     "edtValidate": 240,
     "initInfoBase": 60,
     "loadExtensions": 60,
-    "resultTransformation": 10,
+    "resultTransformation": 50,
     "sonarqube": 90,
     "syntaxCheck": 240,
     "zipInfoBase": 60
